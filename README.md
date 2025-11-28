@@ -10,8 +10,8 @@ Clone this repository to have a Go + Gin server up and running in no time!
 
 | Tool | Version | Notes |
 |---|---|---|
-| Go | 1.11+ | This project is based on [go modules](https://github.com/golang/go/wiki/Modules). |
-| Gin | 1.3.0 | |
+| Go | 1.24+ | This project is based on [go modules](https://github.com/golang/go/wiki/Modules). |
+| Gin | 1.11.0 | |
 
 ## Usage
 
@@ -23,8 +23,6 @@ From the project root:
 #
 $ go build
 $ ./go-gin-bootstrap
-[GIN-debug] [WARNING] Now Gin requires Go 1.6 or later and Go 1.7 will be required soon.
-
 [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
 
 [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
@@ -39,8 +37,6 @@ $ ./go-gin-bootstrap
 # OPTION 2: Run Directly
 #
 $ go run example.go
-[GIN-debug] [WARNING] Now Gin requires Go 1.6 or later and Go 1.7 will be required soon.
-
 [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
 
 [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
